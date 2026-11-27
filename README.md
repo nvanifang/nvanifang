@@ -1,9 +1,9 @@
 <p align="center">
-  <img width="735" height="431" src="https://i.pinimg.com/736x/73/91/e9/7391e91eb82be3a21494161ef5203868.jpg">
+  <img width="735" height="431" src="https://i.pinimg.com/736x/7f/c0/dd/7fc0dda77c2d3478265070abb3edfc77.jpg">
 </p>
 
 <p align="center">
-  <img width="735" src="https://64.media.tumblr.com/53458797ce482ab3455c98eb37dd2085/779aa251fd339498-5d/s2048x3072/d639e0bf56a4306f90bcc63dd86a03f517e2ff4a.pnj">
+  <img width="735" src="https://files.catbox.moe/29r8jy.png">
 </p>
 
  <p align="center">
@@ -16,7 +16,7 @@ nvani  ᶻ 𝗓 𐰁  "   nivi / nivs   "</p>
 ₍^. .^₎Ⳋ</p>
 
 <p align="center">
-  <img src="https://64.media.tumblr.com/200f73655bb73242f39fae96d291d094/tumblr_pl1jv0fQrH1xx06kxo4_100.gifv">
+  <img src="https://64.media.tumblr.com/3326670305c4560ff2b87cc22b1cbc36/tumblr_mihte4dz201qa5edso1_400.gifv">
 </p>
 
 <p align="center">
