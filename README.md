@@ -16,7 +16,7 @@ nvani  ᶻ 𝗓 𐰁  "   nivi / nivs   "</p>
 ₍^. .^₎Ⳋ</p>
 
 <p align="center">
-  <img src="https://64.media.tumblr.com/3326670305c4560ff2b87cc22b1cbc36/tumblr_mihte4dz201qa5edso1_400.gifv">
+  <img width="250" height= "250" src="https://64.media.tumblr.com/3326670305c4560ff2b87cc22b1cbc36/tumblr_mihte4dz201qa5edso1_400.gifv">
 </p>
 
 <p align="center">
